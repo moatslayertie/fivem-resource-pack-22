@@ -1,0 +1,4 @@
+Internal verification notes 0bf5
+Date: 2026-11-29
+Build check: OK
+Housekeeping ahead of the next maintenance window.
